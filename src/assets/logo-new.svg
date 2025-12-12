@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Compact high-contrast logo: white circle with dark wrench icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Plombier &amp; Chauffage</title>
+  <!-- white circular background for contrast on varied headers -->
+  <circle cx="32" cy="32" r="30" fill="#ffffff" />
+  <!-- simple wrench + accent, dark stroke -->
+  <g fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 40c6-6 16-6 22 0" />
+    <path d="M38 22l6-6 4 4-6 6" />
+    <path d="M22 42l6 6" />
+  </g>
+  <circle cx="46" cy="18" r="3" fill="#0f172a" />
+</svg>
