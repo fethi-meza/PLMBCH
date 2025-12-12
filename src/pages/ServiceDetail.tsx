@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, Clock, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -9,6 +10,10 @@ import { getServiceById } from "@/data/services";
 const ServiceDetail = () => {
   const { id } = useParams<{ id: string }>();
   const service = getServiceById(id || "");
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [id]);
 
   if (!service) {
     return (
